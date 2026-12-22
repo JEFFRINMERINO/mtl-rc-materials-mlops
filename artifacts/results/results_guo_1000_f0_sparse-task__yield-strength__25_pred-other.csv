@@ -1,0 +1,4 @@
+dataset,fold,scenario,target,model,chain_mode,rmse_stl,rmse_mtl,rmse_rel_stl,ci95_coverage,aux_shap_share
+guo_1000,0,sparse-task__yield-strength__25,yield-strength,xgboost,pred-other,41.3313,39.3987,1.0491,0.98,0.417
+guo_1000,0,sparse-task__yield-strength__25,tensile-strength,xgboost,pred-other,24.0227,23.1021,1.0398,0.98,0.445
+guo_1000,0,sparse-task__yield-strength__25,elongation,xgboost,pred-other,4.9545,4.8735,1.0166,0.935,0.487

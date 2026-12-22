@@ -1,0 +1,5 @@
+dataset,fold,scenario,target,model,chain_mode,rmse_stl,rmse_mtl,rmse_rel_stl,ci95_coverage,aux_shap_share
+clinical_biomarkers,0,sparse-task__AST__25,AST,xgboost,pred-other,35.0271,35.8218,0.9778,0.907,0.291
+clinical_biomarkers,0,sparse-task__AST__25,ALT,xgboost,pred-other,21.1493,20.6726,1.0231,0.975,0.21
+clinical_biomarkers,0,sparse-task__AST__25,GGT,xgboost,pred-other,29.5264,30.1904,0.978,0.992,0.179
+clinical_biomarkers,0,sparse-task__AST__25,BIL,xgboost,pred-other,18.8193,17.7165,1.0622,0.949,0.169
